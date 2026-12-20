@@ -1,0 +1,6 @@
+H1|Kedi|Mochi|Ayşe|Tekir|2|Aşı|Karma|2026-10-12
+H2|Kopek|Tarçın|Mehmet|Golden|4|Diş Temizliği|Yok|2026-11-03
+H3|Kus|Limon|Zeynep|Muhabbet|1|Gaga Temizliği|Yok|2026-09-20
+H1797798613858|Kedi|Bulut|Ebrar|British Shorthair|5|Tırnak kesimi|Yok|2026-12-20
+H1797798699442|Kedi|Huzur|Sevim|Tekir|1|Aşı|Kuduz|2027-12-01
+H1797798820127|Tavsan|Pamuk|Sema|Mini rex|3|Aşı|Dış Parazit|2026-12-20
